@@ -1,0 +1,1358 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Actividad · Constelación de Moles · Perfil de Polaridades · UTP</title>
+<meta name="description" content="Actividad Semana 3 · Constelación de Moles · Perfil de Polaridades · Tipografía UTP 2026">
+<meta name="theme-color" content="#050503">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Moles UTP">
+<link rel="manifest" href="data:application/json;base64,eyJuYW1lIjoiQ29uc3RlbGFjacOzbiBkZSBNb2xlcyDCtyBQZXJmaWwgZGUgUG9sYXJpZGFkZXMiLCJzaG9ydF9uYW1lIjoiTW9sZXMgVVRQIiwic3RhcnRfdXJsIjoiLiIsImRpc3BsYXkiOiJzdGFuZGFsb25lIiwiYmFja2dyb3VuZF9jb2xvciI6IiMwNTA1MDMiLCJ0aGVtZV9jb2xvciI6IiMwNTA1MDMiLCJpY29ucyI6W3sic3JjIjoiZGF0YTppbWFnZS9zdmcreG1sLCUzQ3N2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxMjggMTI4JyUzRSUzQ3JlY3Qgd2lkdGg9JzEyOCcgaGVpZ2h0PScxMjgnIGZpbGw9JyUyMzA1MDUwMyclMkYlM0UlM0N0ZXh0IHg9JzY0JyB5PSc3OCcgZm9udC1zaXplPSc2NCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nJTIzYzlhMjI3JyUzRSVFMiU5QyVBNiUzQyUyRnRleHQlM0UlM0MlMkZzdmclM0UiLCJzaXplcyI6IjEyOHgxMjgiLCJ0eXBlIjoiaW1hZ2Uvc3ZnK3htbCIsInB1cnBvc2UiOiJhbnkgbWFza2FibGUifV19">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Crect width='128' height='128' fill='%23050503'/%3E%3Ctext x='64' y='78' font-size='64' text-anchor='middle' fill='%23c9a227'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Mono:wght@300;400;500&family=Barlow+Condensed:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* ── RESET & ROOT ── */
+:root{
+  --bg:#050503;--s:#0e0e0a;--s2:#161612;--bd:#26261d;
+  --gold:#c9a227;--w:#f2efe6;--dim:#8a8270;--red:#d94040;--grn:#2e7d52;
+  --accent:#c9a227;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--w);font-family:'Barlow Condensed',sans-serif;font-weight:400;line-height:1.5;min-height:100vh}
+
+/* ── HEADER ── */
+.hdr{background:#000;border-bottom:1px solid var(--bd);padding:14px 28px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:300}
+.brand{font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:900;letter-spacing:-.02em;color:var(--w)}
+.brand em{color:var(--gold);font-style:italic}
+.ctag{font-family:'DM Mono',monospace;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);border:1px solid var(--bd);padding:3px 9px;border-radius:2px}
+
+/* ── WRAPPER ── */
+.wrap{max-width:1020px;margin:0 auto;padding:0 24px}
+
+/* ── SEC LABEL ── */
+.sec-label{font-family:'DM Mono',monospace;font-size:.65rem;letter-spacing:.18em;text-transform:uppercase;display:flex;align-items:center;gap:10px;margin-bottom:18px;color:var(--gold)}
+.sec-label::before{content:'';display:block;width:18px;height:1px;background:currentColor}
+
+/* ── STUDENT BLOCK ── */
+.student-block{background:var(--s);border:1px solid var(--bd);border-radius:5px;padding:22px 24px;margin:28px 0 0}
+.student-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-top:16px}
+.fw{display:flex;flex-direction:column;gap:5px}
+.fw label{font-family:'DM Mono',monospace;font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+.fw input,.fw select{background:var(--bg);border:1px solid var(--bd);border-radius:3px;padding:9px 13px;color:var(--w);font-family:'Barlow Condensed',sans-serif;font-size:.95rem;transition:border-color .2s;-webkit-appearance:none}
+.fw input:focus,.fw select:focus{outline:none;border-color:var(--gold)}
+.fw input.err{border-color:var(--red)!important}
+.em-msg{font-family:'DM Mono',monospace;font-size:.58rem;color:var(--red);display:none}
+.fw.show-err .em-msg{display:block}
+
+/* ── IMAGE ZONE ── */
+.img-section{padding:32px 0 0}
+.img-instructions{background:var(--s2);border:1px solid var(--bd);border-left:3px solid var(--gold);border-radius:0 4px 4px 0;padding:14px 18px;margin-bottom:18px;font-size:.88rem;color:var(--w);line-height:1.7}
+.img-instructions strong{color:var(--gold)}
+.img-instructions code{font-family:'DM Mono',monospace;font-size:.75em;background:#1a1a12;padding:2px 6px;border-radius:2px;color:#aaa}
+.upload-bar{display:flex;align-items:center;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+.btn-upload{display:inline-flex;align-items:center;gap:8px;padding:10px 20px;background:var(--s);border:1px solid var(--bd);border-radius:3px;color:var(--w);font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:.88rem;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;transition:all .2s}
+.btn-upload:hover{border-color:var(--gold);color:var(--gold)}
+.upload-note{font-family:'DM Mono',monospace;font-size:.6rem;color:var(--dim);letter-spacing:.08em}
+#fileInput{display:none}
+
+/* ── STAGE / HOTSPOT CONTAINER ── */
+.stage-outer{position:relative;border-radius:5px;border:2px dashed var(--bd);overflow:hidden;background:var(--s);aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;cursor:crosshair}
+.stage-outer.has-image{border-style:solid;border-color:var(--bd);}
+.stage-placeholder{display:flex;flex-direction:column;align-items:center;gap:12px;color:var(--dim);pointer-events:none;user-select:none;padding:24px}
+.stage-placeholder .big-icon{font-size:3rem;opacity:.4}
+.stage-placeholder p{font-family:'DM Mono',monospace;font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;text-align:center;line-height:1.8;max-width:340px}
+.stage-placeholder .ratio-tag{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:1.1rem;letter-spacing:.1em;color:var(--gold);opacity:.7}
+#stageImg{width:100%;height:100%;object-fit:contain;display:none;user-select:none;pointer-events:none}
+
+/* ── HOTSPOTS ── */
+@keyframes hspulse{0%{box-shadow:0 0 0 0 var(--accent)}65%{box-shadow:0 0 0 9px transparent}100%{box-shadow:0 0 0 0 transparent}}
+.hs{position:absolute;width:28px;height:28px;border-radius:50%;border:2px solid var(--accent);background:rgba(201,162,39,.15);cursor:pointer;z-index:50;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;animation:hspulse 2.6s ease-out infinite;transition:transform .18s,border-color .18s,background .18s;touch-action:none}
+.hs:hover{transform:translate(-50%,-50%) scale(1.25);animation:none;box-shadow:0 0 14px var(--accent)}
+.hs.labeled{border-color:#22d3ee;background:rgba(34,211,238,.18);animation:none}
+.hs.labeled:hover{box-shadow:0 0 14px #22d3ee}
+.hsn{font-family:'DM Mono',monospace;font-size:.62rem;font-weight:500;color:var(--accent);pointer-events:none;user-select:none}
+.hs.labeled .hsn{color:#22d3ee}
+.hs-tag{position:absolute;bottom:calc(100% + 6px);left:50%;transform:translateX(-50%);background:#0b0b08;border:1px solid #22d3ee;border-radius:2px;padding:2px 7px;font-family:'DM Mono',monospace;font-size:.55rem;color:#22d3ee;white-space:nowrap;pointer-events:none;display:none}
+.hs.labeled .hs-tag{display:block}
+.hs-drag-hint{font-family:'DM Mono',monospace;font-size:.6rem;color:var(--dim);text-align:center;margin-top:10px;letter-spacing:.08em}
+
+/* ── MODAL HOTSPOT ── */
+.modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,.78);z-index:500;display:none;align-items:center;justify-content:center;padding:20px}
+.modal-overlay.open{display:flex}
+.modal{background:var(--s2);border:1px solid var(--bd);border-top:3px solid var(--accent);border-radius:5px;padding:24px;width:100%;max-width:480px;position:relative}
+.modal-title{font-family:'Playfair Display',serif;font-weight:900;font-size:1.2rem;margin-bottom:18px;color:var(--w)}
+.modal-title span{color:var(--accent)}
+.mf{display:flex;flex-direction:column;gap:5px;margin-bottom:14px}
+.mf label{font-family:'DM Mono',monospace;font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+.mf input,.mf textarea,.mf select{background:var(--bg);border:1px solid var(--bd);border-radius:3px;padding:9px 13px;color:var(--w);font-family:'Barlow Condensed',sans-serif;font-size:.92rem;transition:border-color .2s;resize:vertical}
+.mf input:focus,.mf textarea:focus,.mf select:focus{outline:none;border-color:var(--accent)}
+.mf textarea{min-height:72px}
+.modal-slider-row{display:flex;align-items:center;gap:10px;margin-bottom:16px}
+.modal-slider-row label{font-family:'DM Mono',monospace;font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);white-space:nowrap}
+.modal-slider-row input[type=range]{flex:1;accent-color:var(--accent)}
+.modal-slider-row .ms-val{font-family:'DM Mono',monospace;font-size:.75rem;color:var(--accent);width:16px;text-align:center}
+.modal-btns{display:flex;gap:10px;justify-content:flex-end}
+.btn-save{padding:9px 22px;background:var(--gold);color:#000;border:none;border-radius:3px;cursor:pointer;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:.88rem;letter-spacing:.1em;text-transform:uppercase;transition:opacity .2s}
+.btn-save:hover{opacity:.85}
+.btn-cancel{padding:9px 18px;background:none;color:var(--dim);border:1px solid var(--bd);border-radius:3px;cursor:pointer;font-family:'DM Mono',monospace;font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;transition:border-color .2s}
+.btn-cancel:hover{border-color:var(--w);color:var(--w)}
+.btn-clear{padding:9px 14px;background:none;color:var(--red);border:1px solid rgba(217,64,64,.3);border-radius:3px;cursor:pointer;font-family:'DM Mono',monospace;font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;transition:border-color .2s}
+.btn-clear:hover{border-color:var(--red)}
+
+/* ── SLIDERS SECTION ── */
+.slider-section{padding:36px 0 0;border-top:1px solid var(--bd);margin-top:32px}
+.sgrid{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start;margin-top:20px}
+@media(max-width:720px){.sgrid{grid-template-columns:1fr}}
+
+/* slider rows */
+.slider-col{display:flex;flex-direction:column;gap:0}
+.sr{display:grid;grid-template-columns:110px 1fr 24px 110px;align-items:center;gap:8px;padding:6px 0;border-bottom:1px solid #0f0f0a}
+.sr:nth-child(even){background:#0c0c09}
+.sl,.srr{font-family:'DM Mono',monospace;font-size:.72rem;letter-spacing:.04em;color:#cdc9c0}
+.sl{text-align:right}
+.srr{text-align:left}
+.sr-val{font-family:'DM Mono',monospace;font-size:.72rem;color:var(--gold);text-align:center;font-weight:500}
+.strack{position:relative;display:flex;flex-direction:column;gap:0}
+.slider{-webkit-appearance:none;width:100%;height:4px;border-radius:2px;background:linear-gradient(to right,var(--gold) 0%,var(--gold) 50%,#333 50%,#333 100%);outline:none;cursor:pointer;margin:0}
+.slider::-webkit-slider-thumb{-webkit-appearance:none;width:14px;height:14px;border-radius:50%;background:var(--gold);border:2px solid #000;cursor:pointer;transition:transform .15s;box-shadow:0 0 0 2px var(--gold)}
+.slider::-webkit-slider-thumb:hover{transform:scale(1.3)}
+.slider::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:var(--gold);border:2px solid #000;cursor:pointer}
+.sticks{display:flex;justify-content:space-between;padding:0 1px;margin-top:3px}
+.sticks span{width:1px;height:4px;background:#333}
+
+/* axis legend */
+.axis-legend{background:var(--s);border:1px solid var(--bd);border-radius:5px;padding:16px;margin-bottom:16px}
+.ax-row{display:flex;align-items:baseline;gap:10px;margin-bottom:10px}
+.ax-row:last-child{margin-bottom:0}
+.ax-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0}
+.ax-lbl{font-family:'DM Mono',monospace;font-size:.63rem;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
+.ax-val{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:.9rem;color:var(--w);letter-spacing:.04em}
+
+/* ── LIVE CHART ── */
+.chart-wrap{background:var(--s);border:1px solid var(--bd);border-radius:5px;padding:16px;overflow-x:auto}
+.chart-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.chart-title{font-family:'Playfair Display',serif;font-weight:700;font-size:.95rem;color:var(--w)}
+.chart-lr-label{display:flex;justify-content:space-between;font-family:'DM Mono',monospace;font-size:.58rem;color:#555;letter-spacing:.06em;margin-bottom:4px}
+#liveChart{width:100%;height:auto;display:block}
+
+/* pole legend under chart */
+.pole-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.pole-box{background:var(--s2);border:1px solid var(--bd);border-left:3px solid;border-radius:0 3px 3px 0;padding:10px 14px}
+.pole-label{font-family:'DM Mono',monospace;font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;margin-bottom:6px}
+.pole-attrs{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:.85rem;color:var(--w);letter-spacing:.04em;line-height:1.6}
+
+/* ── QUIZ SECTION ── */
+.quiz-section{padding:36px 0 24px;border-top:1px solid var(--bd);margin-top:32px}
+.qb{background:var(--s);border:1px solid var(--bd);border-radius:5px;padding:20px;margin-bottom:16px;transition:border-color .2s}
+.qb.err{border-color:var(--red)!important}
+.qnum{font-family:'DM Mono',monospace;font-size:.63rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px;color:var(--gold)}
+.qtxt{font-family:'Playfair Display',serif;font-size:.96rem;font-weight:700;line-height:1.55;margin-bottom:12px;color:var(--w)}
+.req{color:var(--red);margin-left:3px}
+.qta{width:100%;min-height:100px;background:var(--bg);border:1px solid var(--bd);border-radius:3px;padding:10px 14px;color:var(--w);font-family:'Barlow Condensed',sans-serif;font-size:.92rem;font-weight:400;resize:vertical;transition:border-color .2s}
+.qta:focus{outline:none;border-color:var(--gold)}
+.qta::placeholder{color:#4a4a40;opacity:1}
+
+/* ── SUBMIT ── */
+.submit-wrap{padding:24px 0 36px}
+.submit-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:12px}
+.btn-sub{padding:13px 36px;border:none;border-radius:3px;cursor:pointer;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:1rem;letter-spacing:.13em;text-transform:uppercase;background:var(--gold);color:#000;transition:opacity .2s,transform .15s}
+.btn-sub:hover{opacity:.85;transform:translateY(-1px)}
+.fnote{font-family:'DM Mono',monospace;font-size:.6rem;letter-spacing:.08em;color:var(--dim);line-height:1.7}
+.ok-msg{background:rgba(46,125,82,.14);border:1px solid var(--grn);border-radius:4px;padding:13px 17px;font-size:.9rem;color:#4ade80;font-family:'Barlow Condensed',sans-serif;display:none;margin-top:10px}
+
+/* ── FOOTER ── */
+.ftr{background:#000;border-top:1px solid var(--bd);padding:17px 28px;text-align:center;font-family:'DM Mono',monospace;font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
+.ftr span{color:var(--gold)}
+
+/* ── RESPONSIVE ── */
+@media(max-width:680px){
+  .sr{grid-template-columns:80px 1fr 20px 80px;gap:5px}
+  .sl,.srr{font-size:.62rem}
+  .wrap{padding:0 14px}
+  .hdr{padding:12px 16px}
+}
+
+/* ── PRINT / PDF BUTTON ── */
+.btn-print{display:inline-flex;align-items:center;gap:6px;padding:7px 16px;background:none;border:1px solid var(--bd);border-radius:3px;color:var(--dim);font-family:'DM Mono',monospace;font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;transition:all .2s;white-space:nowrap}
+.btn-print:hover{border-color:var(--gold);color:var(--gold)}
+.btn-print svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+/* ── PWA INSTALL BUTTON ── */
+.btn-install{display:none;align-items:center;gap:6px;padding:7px 16px;background:none;border:1px solid var(--bd);border-radius:3px;color:var(--dim);font-family:'DM Mono',monospace;font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;transition:all .2s;white-space:nowrap}
+.btn-install:hover{border-color:var(--gold);color:var(--gold)}
+.btn-install svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.hdr-actions{display:flex;align-items:center;gap:8px}
+
+/* ── PWA OFFLINE BANNER ── */
+.offline-bar{display:none;background:#d9404080;text-align:center;font-family:'DM Mono',monospace;font-size:.6rem;letter-spacing:.08em;color:#fff;padding:4px 0}
+.offline-bar.show{display:block}
+
+/* ══════════════════════════════════════════════
+   PRINT SUMMARY · Solo visible al imprimir/PDF
+   ══════════════════════════════════════════════ */
+.print-summary{display:none}
+
+/* ── @MEDIA PRINT ── */
+@media print{
+  *{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important;color-adjust:exact!important}
+  body{background:#fff!important;color:#1a1a1a!important;font-size:10pt}
+  .hdr{position:relative!important;background:#000!important;-webkit-print-color-adjust:exact!important}
+  .btn-print,.btn-install,.btn-upload,.upload-bar,.hs-drag-hint,.btn-sub,.fnote,.submit-wrap,.modal-overlay,.offline-bar,.img-instructions{display:none!important}
+  .wrap{max-width:100%;padding:0 20px}
+
+  /* ── Ocultar controles de formulario interactivos ── */
+  .student-block{display:none!important}
+  .slider-section .slider-col{display:none!important}
+  .quiz-section .qta{display:none!important}
+
+  /* ── Mostrar el resumen imprimible ── */
+  .print-summary{display:block!important}
+
+  .print-summary .ps-block{
+    background:#fff!important;border:1px solid #ccc!important;border-radius:4px;
+    padding:14px 18px;margin-bottom:14px;break-inside:avoid;
+    page-break-inside:avoid
+  }
+  .print-summary .ps-title{
+    font-family:'Playfair Display',serif;font-weight:900;font-size:11pt;
+    color:#1a1a1a;margin-bottom:10px;border-bottom:2px solid #b8860b;
+    padding-bottom:6px
+  }
+  .print-summary .ps-grid{
+    display:grid;grid-template-columns:1fr 1fr;gap:6px 20px
+  }
+  .print-summary .ps-field{
+    display:flex;flex-direction:column;gap:2px;margin-bottom:4px
+  }
+  .print-summary .ps-label{
+    font-family:'DM Mono',monospace;font-size:7pt;letter-spacing:.1em;
+    text-transform:uppercase;color:#888
+  }
+  .print-summary .ps-value{
+    font-family:'Barlow Condensed',sans-serif;font-size:10.5pt;font-weight:600;
+    color:#1a1a1a;border-bottom:1px dotted #ddd;padding-bottom:2px;
+    word-break:break-word
+  }
+  .print-summary .ps-value.ps-email{color:#0066cc;text-decoration:underline}
+
+  /* Hotspot table */
+  .print-summary .ps-hs-table{
+    width:100%;border-collapse:collapse;font-size:8.5pt;margin-top:6px
+  }
+  .print-summary .ps-hs-table th{
+    background:#f0ead6!important;-webkit-print-color-adjust:exact!important;
+    font-family:'DM Mono',monospace;font-size:7pt;letter-spacing:.08em;
+    text-transform:uppercase;text-align:left;padding:5px 8px;
+    border:1px solid #ddd;color:#555
+  }
+  .print-summary .ps-hs-table td{
+    padding:5px 8px;border:1px solid #ddd;vertical-align:top;
+    font-family:'Barlow Condensed',sans-serif;color:#1a1a1a
+  }
+  .print-summary .ps-hs-table td.ps-hs-num{
+    text-align:center;font-family:'DM Mono',monospace;font-weight:700;
+    color:#b8860b;width:30px
+  }
+  .print-summary .ps-hs-table td.ps-hs-val{
+    text-align:center;font-family:'DM Mono',monospace;font-weight:700;
+    color:#b8860b;width:40px
+  }
+
+  /* Polarity values table */
+  .print-summary .ps-pol-table{
+    width:100%;border-collapse:collapse;font-size:8.5pt;margin-top:6px
+  }
+  .print-summary .ps-pol-table th{
+    background:#f0ead6!important;-webkit-print-color-adjust:exact!important;
+    font-family:'DM Mono',monospace;font-size:7pt;letter-spacing:.06em;
+    text-transform:uppercase;text-align:center;padding:4px 6px;
+    border:1px solid #ddd;color:#555
+  }
+  .print-summary .ps-pol-table td{
+    padding:4px 6px;border:1px solid #ddd;font-family:'Barlow Condensed',sans-serif;
+    color:#1a1a1a;font-size:9pt
+  }
+  .print-summary .ps-pol-table td.ps-pol-l{text-align:right;width:30%}
+  .print-summary .ps-pol-table td.ps-pol-v{
+    text-align:center;font-family:'DM Mono',monospace;font-weight:700;
+    color:#b8860b;width:10%
+  }
+  .print-summary .ps-pol-table td.ps-pol-r{text-align:left;width:30%}
+  .print-summary .ps-pol-table td.ps-pol-bar{width:30%;padding:4px 2px}
+  .print-summary .ps-bar-track{
+    width:100%;height:6px;background:#eee;border-radius:3px;position:relative
+  }
+  .print-summary .ps-bar-dot{
+    position:absolute;top:-2px;width:10px;height:10px;border-radius:50%;
+    background:#b8860b!important;-webkit-print-color-adjust:exact!important;
+    transform:translateX(-50%)
+  }
+
+  /* Questions text */
+  .print-summary .ps-answer{
+    font-family:'Barlow Condensed',sans-serif;font-size:10pt;font-weight:400;
+    color:#1a1a1a;line-height:1.55;white-space:pre-wrap;word-break:break-word;
+    border-left:3px solid #b8860b;padding:8px 14px;margin-top:6px;
+    background:#fdfcf8!important;-webkit-print-color-adjust:exact!important
+  }
+
+  /* Axis summary for print */
+  .print-summary .ps-axis-row{
+    display:flex;align-items:center;gap:8px;margin-bottom:4px
+  }
+  .print-summary .ps-axis-dot{
+    width:8px;height:8px;border-radius:50%;flex-shrink:0;
+    -webkit-print-color-adjust:exact!important
+  }
+  .print-summary .ps-axis-label{
+    font-family:'DM Mono',monospace;font-size:7.5pt;color:#888;
+    letter-spacing:.08em;text-transform:uppercase;width:100px
+  }
+  .print-summary .ps-axis-val{
+    font-family:'Barlow Condensed',sans-serif;font-size:10pt;font-weight:700;
+    color:#1a1a1a
+  }
+
+  /* Chart and other elements */
+  .qb{background:#fff!important;border:1px solid #ccc!important;break-inside:avoid;page-break-inside:avoid}
+  .chart-wrap,.axis-legend,.pole-box{background:#fff!important;border:1px solid #ccc!important;break-inside:avoid;page-break-inside:avoid}
+  .sec-label{color:#b8860b!important}
+  .fw input,.fw select,.mf input,.mf textarea,.mf select{border:1px solid #ccc!important;background:#fafafa!important;color:#1a1a1a!important}
+  .stage-outer{border:1px solid #ccc!important;break-inside:avoid;page-break-inside:avoid;max-height:55vh}
+  .hs{border:2px solid #333!important;background:rgba(0,0,0,.1)!important;animation:none!important}
+  .hs.labeled{border-color:#0077aa!important}
+  .hs-tag{background:#fff!important;border-color:#0077aa!important;color:#0077aa!important}
+  .sgrid{grid-template-columns:1fr!important;gap:16px}
+  .slider-col .sr{background:#fafafa!important;border-bottom:1px solid #eee!important}
+  .sr-val{color:#b8860b!important}
+  .sl,.srr{color:#333!important}
+  .ftr{background:#000!important;-webkit-print-color-adjust:exact!important}
+  .ok-msg{display:none!important}
+  #liveChart rect{fill:#fafafa!important}
+
+  /* Timestamp */
+  .print-summary .ps-timestamp{
+    font-family:'DM Mono',monospace;font-size:7pt;color:#aaa;
+    text-align:right;letter-spacing:.06em;margin-top:6px
+  }
+
+  @page{size:A4 portrait;margin:12mm 10mm}
+}
+</style>
+</head>
+<body>
+
+<!-- MODAL hotspot editor -->
+<div class="modal-overlay" id="modal">
+  <div class="modal">
+    <div class="modal-title">Hotspot <span id="modal-num">1</span> · Atributo de Moles</div>
+    <div class="mf">
+      <label>Nombre del atributo (Constelación de Moles)</label>
+      <select id="m-attr">
+        <option value="">— selecciona o escribe abajo —</option>
+        <option value="Asta principal">Asta principal</option><option value="Bowl / contraforma">Bowl / contraforma</option><option value="Terminal / remate">Terminal / remate</option><option value="Ápex / vértice">Ápex / vértice</option><option value="Serif / sans">Serif / sans</option><option value="Contraste de trazo">Contraste de trazo</option><option value="Descendente">Descendente</option><option value="Ascendente">Ascendente</option><option value="Módulo / espaciado">Módulo / espaciado</option>
+        <option value="custom">Otro…</option>
+      </select>
+    </div>
+    <div class="mf" id="m-custom-wrap" style="display:none">
+      <label>Nombre personalizado</label>
+      <input type="text" id="m-custom" placeholder="Ej: Eje óptico, Remate, Inclinación…">
+    </div>
+    <div class="mf">
+      <label>Descripción / connotación tipográfica</label>
+      <textarea id="m-desc" placeholder="Ej: El bowl cerrado de la 'g' genera tensión entre Pesado (val.6) y Activo (val.2)…"></textarea>
+    </div>
+    <div class="modal-slider-row">
+      <label>Valor en el perfil</label>
+      <span style="font-family:'DM Mono',monospace;font-size:.6rem;color:#555">1</span>
+      <input type="range" min="1" max="7" value="4" id="m-val" oninput="document.getElementById('m-val-display').textContent=this.value">
+      <span style="font-family:'DM Mono',monospace;font-size:.6rem;color:#555">7</span>
+      <span class="ms-val" id="m-val-display">4</span>
+    </div>
+    <div class="modal-btns">
+      <button class="btn-clear" onclick="clearHotspot()">Borrar</button>
+      <button class="btn-cancel" onclick="closeModal()">Cancelar</button>
+      <button class="btn-save" onclick="saveHotspot()">Guardar ✓</button>
+    </div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="hdr">
+  <div class="brand">Constelación de <em>Moles</em> · Perfil de Polaridades</div>
+  <div class="hdr-actions">
+    <button class="btn-print" onclick="printPDF()" title="Imprimir / Guardar PDF">
+      <svg viewBox="0 0 24 24"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+      PDF
+    </button>
+    <button class="btn-install" id="btnInstall" onclick="installPWA()" title="Instalar app">
+      <svg viewBox="0 0 24 24"><path d="M12 15V3M12 15l-4-4M12 15l4-4M2 17l.621 2.485A2 2 0 0 0 4.561 21h14.878a2 2 0 0 0 1.94-1.515L22 17"/></svg>
+      Instalar
+    </button>
+    <div class="ctag">UTP · Semana 3 · 2026</div>
+  </div>
+</header>
+<div class="offline-bar" id="offlineBar">⚡ Modo sin conexión · Los datos se mantienen en el dispositivo</div>
+
+<form id="mainForm" novalidate onsubmit="submitForm(event)">
+<div class="wrap">
+
+  <!-- STUDENT DATA -->
+  <div class="student-block">
+    <div class="sec-label">Datos del estudiante</div>
+    <div class="student-grid">
+      <div class="fw" id="fw-nombre">
+        <label>Nombre completo <span class="req">*</span></label>
+        <input type="text" id="nombre" placeholder="Nombre y apellidos">
+        <span class="em-msg">Campo obligatorio</span>
+      </div>
+      <div class="fw" id="fw-email">
+        <label>Correo electrónico <span class="req">*</span></label>
+        <input type="email" id="email" placeholder="correo@dominio.com">
+        <span class="em-msg">Correo inválido</span>
+      </div>
+      <div class="fw">
+        <label>Código de estudiante</label>
+        <input type="text" id="codigo" placeholder="Ej: U20201234">
+      </div>
+      <div class="fw">
+        <label>Sección / Turno</label>
+        <input type="text" id="seccion" placeholder="Ej: A · Noche">
+      </div>
+      <div class="fw">
+        <label>Nombre de la tipografía analizada <span class="req">*</span></label>
+        <input type="text" id="tipografia" placeholder="Ej: Helvetica Neue Bold">
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ PRINT SUMMARY (solo visible al imprimir) ═══ -->
+  <div class="print-summary" id="printSummary">
+    <!-- Se genera dinámicamente por JS antes de imprimir -->
+  </div>
+
+  <!-- IMAGE SECTION -->
+  <div class="img-section">
+    <div class="sec-label" style="padding-top:32px">Imagen tipográfica · Constelación activa de Moles</div>
+
+    <div class="img-instructions">
+      <strong>📐 Instrucciones para la imagen:</strong><br>
+      Inserta una captura de pantalla o imagen de tu tipografía en formato <strong>horizontal / apaisado</strong> (proporción 16:9 o similar, mínimo 1280×720 px).<br>
+      — Usa <code>Windows: Win + Shift + S</code> · <code>Mac: Cmd + Shift + 4</code> · <code>Snipping Tool</code><br>
+      — La imagen debe mostrar el logotipo o palabra tipográfica sobre fondo neutro (blanco o negro) para facilitar el análisis formal.<br>
+      — Haz clic en <strong style="color:var(--gold)">Cargar imagen</strong> y luego <strong>arrastra los hotspots</strong> a las partes que deseas analizar.<br>
+      — Haz clic en cada hotspot <strong style="color:var(--gold)">●</strong> para etiquetarlo con el atributo de Moles correspondiente.
+    </div>
+
+    <div class="upload-bar">
+      <label class="btn-upload" for="fileInput">⊕ Cargar imagen</label>
+      <input type="file" id="fileInput" accept="image/*" onchange="loadImage(this)">
+      <span class="upload-note">JPG, PNG, WEBP · Proporción recomendada 16:9 · Horizontal</span>
+    </div>
+
+    <!-- STAGE -->
+    <div class="stage-outer" id="stageOuter">
+      <div class="stage-placeholder" id="stagePlaceholder">
+        <div class="big-icon">▭</div>
+        <div class="ratio-tag">16 : 9 · HORIZONTAL</div>
+        <p>Haz clic en <strong>Cargar imagen</strong> para insertar tu captura de pantalla tipográfica.<br>
+        La imagen se ajustará automáticamente al marco apaisado.</p>
+      </div>
+      <img id="stageImg" src="" alt="Imagen tipográfica">
+      <!-- HOTSPOTS generated here -->
+      <div class="hs" id="hs0" data-id="0" style="left:18%;top:30%" draggable="false" onclick="openHsModal(0)" title="Hotspot 1: clic para etiquetar"><span class="hsn">1</span></div>
+<div class="hs" id="hs1" data-id="1" style="left:35%;top:22%" draggable="false" onclick="openHsModal(1)" title="Hotspot 2: clic para etiquetar"><span class="hsn">2</span></div>
+<div class="hs" id="hs2" data-id="2" style="left:52%;top:28%" draggable="false" onclick="openHsModal(2)" title="Hotspot 3: clic para etiquetar"><span class="hsn">3</span></div>
+<div class="hs" id="hs3" data-id="3" style="left:68%;top:32%" draggable="false" onclick="openHsModal(3)" title="Hotspot 4: clic para etiquetar"><span class="hsn">4</span></div>
+<div class="hs" id="hs4" data-id="4" style="left:82%;top:40%" draggable="false" onclick="openHsModal(4)" title="Hotspot 5: clic para etiquetar"><span class="hsn">5</span></div>
+<div class="hs" id="hs5" data-id="5" style="left:22%;top:62%" draggable="false" onclick="openHsModal(5)" title="Hotspot 6: clic para etiquetar"><span class="hsn">6</span></div>
+<div class="hs" id="hs6" data-id="6" style="left:45%;top:72%" draggable="false" onclick="openHsModal(6)" title="Hotspot 7: clic para etiquetar"><span class="hsn">7</span></div>
+<div class="hs" id="hs7" data-id="7" style="left:65%;top:60%" draggable="false" onclick="openHsModal(7)" title="Hotspot 8: clic para etiquetar"><span class="hsn">8</span></div>
+<div class="hs" id="hs8" data-id="8" style="left:80%;top:70%" draggable="false" onclick="openHsModal(8)" title="Hotspot 9: clic para etiquetar"><span class="hsn">9</span></div>
+
+    </div>
+    <div class="hs-drag-hint">✦ Arrastra los hotspots · Clic para etiquetar con atributo de Moles</div>
+  </div>
+
+  <!-- POLARITY SLIDERS -->
+  <div class="slider-section">
+    <div class="sec-label">Perfil de Polaridades — Diferencial Semántico de Osgood</div>
+    <p style="font-family:'DM Mono',monospace;font-size:.66rem;color:var(--dim);letter-spacing:.08em;margin-bottom:22px;line-height:1.8">
+      Desplaza cada barra para indicar la posición de tu tipografía entre los polos.<br>
+      <strong style="color:#ccc">1</strong> = polo izquierdo extremo &nbsp;·&nbsp; <strong style="color:var(--gold)">4</strong> = neutro &nbsp;·&nbsp; <strong style="color:#ccc">7</strong> = polo derecho extremo
+    </p>
+
+    <div class="sgrid">
+      <!-- Slider rows left col -->
+      <div class="slider-col" id="sliderCol">
+        
+        <div class="sr" id="row0">
+          <span class="sl">Claro</span>
+          <div class="strack">
+            <input type="range" min="1" max="7" value="4" class="slider" id="s0" data-index="0" oninput="onSlider(0,this.value)">
+            <div class="sticks"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          </div>
+          <span class="sr-val" id="sv0">4</span>
+          <span class="srr">Confuso</span>
+        </div>
+        <div class="sr" id="row1">
+          <span class="sl">Fácil</span>
+          <div class="strack">
+            <input type="range" min="1" max="7" value="4" class="slider" id="s1" data-index="1" oninput="onSlider(1,this.value)">
+            <div class="sticks"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          </div>
+          <span class="sr-val" id="sv1">4</span>
+          <span class="srr">Difícil</span>
+        </div>
+        <div class="sr" id="row2">
+          <span class="sl">Rico</span>
+          <div class="strack">
+            <input type="range" min="1" max="7" value="4" class="slider" id="s2" data-index="2" oninput="onSlider(2,this.value)">
+            <div class="sticks"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          </div>
+          <span class="sr-val" id="sv2">4</span>
+          <span class="srr">Pobre</span>
+        </div>
+        <div class="sr" id="row3">
+          <span class="sl">Lento</span>
+          <div class="strack">
+            <input type="range" min="1" max="7" value="4" class="slider" id="s3" data-index="3" oninput="onSlider(3,this.value)">
+            <div class="sticks"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          </div>
+          <span class="sr-val" id="sv3">4</span>
+          <span class="srr">Rápido</span>
+        </div>
+        <div class="sr" id="row4">
+          <span class="sl">Funcional</span>
+          <div class="strack">
+            <input type="range" min="1" max="7" value="4" class="slider" id="s4" data-index="4" oninput="onSlider(4,this.value)">
+            <div class="sticks"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          </div>
+          <span class="sr-val" id="sv4">4</span>
+          <span class="srr">Decorativo</span>
+        </div>
+        <div class="sr" id="row5">
+          <span class="sl">Joven</span>
+          <div class="strack">
+            <input type="range" min="1" max="7" value="4" class="slider" id="s5" data-index="5" oninput="onSlider(5,this.value)">
+            <div class="sticks"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          </div>
+          <span class="sr-val" id="sv5">4</span>
+          <span class="srr">Viejo</span>
+        </div>
+        <div class="sr" id="row6">
+          <span class="sl">Dinámico</span>
+          <div class="strack">
+            <input type="range" min="1" max="7" value="4" class="slider" id="s6" data-index="6" oninput="onSlider(6,this.value)">
+            <div class="sticks"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          </div>
+          <span class="sr-val" id="sv6">4</span>
+          <span class="srr">Estático</span>
+        </div>
+        <div class="sr" id="row7">
+          <span class="sl">Sobrio</span>
+          <div class="strack">
+            <input type="range" min="1" max="7" value="4" class="slider" id="s7" data-index="7" oninput="onSlider(7,this.value)">
+            <div class="sticks"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          </div>
+          <span class="sr-val" id="sv7">4</span>
+          <span class="srr">Recargado</span>
+        </div>
+        <div class="sr" id="row8">
+          <span class="sl">Ligero</span>
+          <div class="strack">
+            <input type="range" min="1" max="7" value="4" class="slider" id="s8" data-index="8" oninput="onSlider(8,this.value)">
+            <div class="sticks"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          </div>
+          <span class="sr-val" id="sv8">4</span>
+          <span class="srr">Pesado</span>
+        </div>
+        <div class="sr" id="row9">
+          <span class="sl">Elegante</span>
+          <div class="strack">
+            <input type="range" min="1" max="7" value="4" class="slider" id="s9" data-index="9" oninput="onSlider(9,this.value)">
+            <div class="sticks"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          </div>
+          <span class="sr-val" id="sv9">4</span>
+          <span class="srr">Vulgar</span>
+        </div>
+        <div class="sr" id="row10">
+          <span class="sl">Moderno</span>
+          <div class="strack">
+            <input type="range" min="1" max="7" value="4" class="slider" id="s10" data-index="10" oninput="onSlider(10,this.value)">
+            <div class="sticks"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          </div>
+          <span class="sr-val" id="sv10">4</span>
+          <span class="srr">Tradicional</span>
+        </div>
+        <div class="sr" id="row11">
+          <span class="sl">Simple</span>
+          <div class="strack">
+            <input type="range" min="1" max="7" value="4" class="slider" id="s11" data-index="11" oninput="onSlider(11,this.value)">
+            <div class="sticks"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          </div>
+          <span class="sr-val" id="sv11">4</span>
+          <span class="srr">Complicado</span>
+        </div>
+        <div class="sr" id="row12">
+          <span class="sl">Antiguo</span>
+          <div class="strack">
+            <input type="range" min="1" max="7" value="4" class="slider" id="s12" data-index="12" oninput="onSlider(12,this.value)">
+            <div class="sticks"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          </div>
+          <span class="sr-val" id="sv12">4</span>
+          <span class="srr">Nuevo</span>
+        </div>
+        <div class="sr" id="row13">
+          <span class="sl">Fuerte</span>
+          <div class="strack">
+            <input type="range" min="1" max="7" value="4" class="slider" id="s13" data-index="13" oninput="onSlider(13,this.value)">
+            <div class="sticks"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          </div>
+          <span class="sr-val" id="sv13">4</span>
+          <span class="srr">Débil</span>
+        </div>
+        <div class="sr" id="row14">
+          <span class="sl">Artificial</span>
+          <div class="strack">
+            <input type="range" min="1" max="7" value="4" class="slider" id="s14" data-index="14" oninput="onSlider(14,this.value)">
+            <div class="sticks"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          </div>
+          <span class="sr-val" id="sv14">4</span>
+          <span class="srr">Natural</span>
+        </div>
+        <div class="sr" id="row15">
+          <span class="sl">Clásico</span>
+          <div class="strack">
+            <input type="range" min="1" max="7" value="4" class="slider" id="s15" data-index="15" oninput="onSlider(15,this.value)">
+            <div class="sticks"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          </div>
+          <span class="sr-val" id="sv15">4</span>
+          <span class="srr">Romántico</span>
+        </div>
+        <div class="sr" id="row16">
+          <span class="sl">Grueso</span>
+          <div class="strack">
+            <input type="range" min="1" max="7" value="4" class="slider" id="s16" data-index="16" oninput="onSlider(16,this.value)">
+            <div class="sticks"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          </div>
+          <span class="sr-val" id="sv16">4</span>
+          <span class="srr">Delgado</span>
+        </div>
+        <div class="sr" id="row17">
+          <span class="sl">Específico</span>
+          <div class="strack">
+            <input type="range" min="1" max="7" value="4" class="slider" id="s17" data-index="17" oninput="onSlider(17,this.value)">
+            <div class="sticks"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          </div>
+          <span class="sr-val" id="sv17">4</span>
+          <span class="srr">General</span>
+        </div>
+        <div class="sr" id="row18">
+          <span class="sl">Placentero</span>
+          <div class="strack">
+            <input type="range" min="1" max="7" value="4" class="slider" id="s18" data-index="18" oninput="onSlider(18,this.value)">
+            <div class="sticks"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          </div>
+          <span class="sr-val" id="sv18">4</span>
+          <span class="srr">Agobiante</span>
+        </div>
+        <div class="sr" id="row19">
+          <span class="sl">Activo</span>
+          <div class="strack">
+            <input type="range" min="1" max="7" value="4" class="slider" id="s19" data-index="19" oninput="onSlider(19,this.value)">
+            <div class="sticks"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          </div>
+          <span class="sr-val" id="sv19">4</span>
+          <span class="srr">Pasivo</span>
+        </div>
+        <div class="sr" id="row20">
+          <span class="sl">Masculino</span>
+          <div class="strack">
+            <input type="range" min="1" max="7" value="4" class="slider" id="s20" data-index="20" oninput="onSlider(20,this.value)">
+            <div class="sticks"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          </div>
+          <span class="sr-val" id="sv20">4</span>
+          <span class="srr">Femenino</span>
+        </div>
+        <div class="sr" id="row21">
+          <span class="sl">Tímido</span>
+          <div class="strack">
+            <input type="range" min="1" max="7" value="4" class="slider" id="s21" data-index="21" oninput="onSlider(21,this.value)">
+            <div class="sticks"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          </div>
+          <span class="sr-val" id="sv21">4</span>
+          <span class="srr">Valeroso</span>
+        </div>
+        <div class="sr" id="row22">
+          <span class="sl">Discreto</span>
+          <div class="strack">
+            <input type="range" min="1" max="7" value="4" class="slider" id="s22" data-index="22" oninput="onSlider(22,this.value)">
+            <div class="sticks"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          </div>
+          <span class="sr-val" id="sv22">4</span>
+          <span class="srr">Agresivo</span>
+        </div>
+      </div>
+
+      <!-- Right col: live chart + axis legend -->
+      <div>
+        <div class="axis-legend">
+          <div class="ax-row">
+            <div class="ax-dot" style="background:#ef4444"></div>
+            <div>
+              <div class="ax-lbl">Eje de Potencia</div>
+              <div class="ax-val" id="ax1-val">—</div>
+            </div>
+          </div>
+          <div class="ax-row">
+            <div class="ax-dot" style="background:var(--gold)"></div>
+            <div>
+              <div class="ax-lbl">Eje de Actividad</div>
+              <div class="ax-val" id="ax2-val">—</div>
+            </div>
+          </div>
+          <div class="ax-row">
+            <div class="ax-dot" style="background:#22d3ee"></div>
+            <div>
+              <div class="ax-lbl">Eje de Valoración</div>
+              <div class="ax-val" id="ax3-val">—</div>
+            </div>
+          </div>
+        </div>
+        <div class="chart-wrap">
+          <div class="chart-head">
+            <div class="chart-title">Perfil tipográfico <span style="color:var(--gold)" id="chartName">—</span></div>
+          </div>
+          <div class="chart-lr-label"><span>← polo izq.</span><span>polo der. →</span></div>
+          <svg id="liveChart" viewBox="0 0 360 690" xmlns="http://www.w3.org/2000/svg"></svg>
+        </div>
+        <div class="pole-grid">
+          <div class="pole-box" style="border-left-color:#ef4444">
+            <div class="pole-label" style="color:#ef4444">Polo izquierdo dominante</div>
+            <div class="pole-attrs" id="left-dominant">—</div>
+          </div>
+          <div class="pole-box" style="border-left-color:#22d3ee">
+            <div class="pole-label" style="color:#22d3ee">Polo derecho dominante</div>
+            <div class="pole-attrs" id="right-dominant">—</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- OPEN QUESTIONS -->
+  <div class="quiz-section">
+    <div class="sec-label">Cuestionario · Análisis tipográfico</div>
+
+    <div class="qb" id="qb1">
+      <div class="qnum">P01 · Análisis formal + connotación <span class="req">*</span></div>
+      <div class="qtxt">Describe al menos dos atributos formales visibles de tu tipografía (asta, bowl, terminal, serif, contraste, eje óptico, módulo, etc.) y su valor connotativo según la Constelación de Atributos de Moles. Justifica la posición asignada en el Perfil de Polaridades.</div>
+      <textarea class="qta" id="qa1" placeholder="Atributo formal → descripción morfológica → valor psicológico en el diferencial semántico (Ej: la asta ultra-bold desplaza el perfil hacia Grueso val.1 y Fuerte val.1, connotando autoridad y dominio visual)…"></textarea>
+    </div>
+
+    <div class="qb" id="qb2">
+      <div class="qnum">P02 · Retícula y tono de voz <span class="req">*</span></div>
+      <div class="qtxt">Describe cómo la disposición compositiva de tu tipografía (retícula de Moles: módulos, nodos y ritmo) refuerza o contradice el tono de voz identificado en el Perfil de Polaridades. ¿Qué tensiones semánticas aparecen entre los ejes de Potencia, Actividad y Valoración?</div>
+      <textarea class="qta" id="qa2" placeholder="Reflexiona sobre el ritmo, la jerarquía visual y la densidad de la composición. ¿Cómo se relacionan los nodos de la retícula de Moles con los valores extremos del perfil?…"></textarea>
+    </div>
+
+    <div class="qb" id="qb3">
+      <div class="qnum">P03 · Propuesta creativa <span class="req">*</span></div>
+      <div class="qtxt">En tu diseño tipográfico, propón una modificación formal concreta (cambio de peso, inclinación, terminales, contraste, espaciado, etc.) y justifica el desplazamiento que produciría en el Perfil de Polaridades según Moles. ¿Hacia qué polo se movería el perfil y por qué?</div>
+      <textarea class="qta" id="qa3" placeholder="Si modificara [atributo formal específico], el perfil se desplazaría desde [valor actual] hacia [nuevo polo] porque… Este cambio afectaría principalmente el eje de [Potencia / Actividad / Valoración]…"></textarea>
+    </div>
+  </div>
+
+  <!-- SUBMIT -->
+  <div class="submit-wrap">
+    <div class="submit-row">
+      <button type="submit" class="btn-sub">Enviar Actividad ›</button>
+      <span class="fnote">Recibirás una copia en tu correo · Docente: c12139@utp.edu.pe</span>
+    </div>
+    <div class="ok-msg" id="ok-msg">✓ Actividad enviada. Confirma el envío en tu cliente de correo.</div>
+  </div>
+
+</div><!-- /wrap -->
+</form>
+
+<footer class="ftr">
+  Docente: <span>Mg Mario Quiroz</span> · Curso: <span>Tipografía</span> · <span>2026</span> · Semana <span>3</span>
+  &nbsp;·&nbsp; Universidad Tecnológica del Perú
+</footer>
+
+<script>
+// ── PAIRS ──
+const PAIRS = [['Claro','Confuso'],['Fácil','Difícil'],['Rico','Pobre'],['Lento','Rápido'],['Funcional','Decorativo'],['Joven','Viejo'],['Dinámico','Estático'],['Sobrio','Recargado'],['Ligero','Pesado'],['Elegante','Vulgar'],['Moderno','Tradicional'],['Simple','Complicado'],['Antiguo','Nuevo'],['Fuerte','Débil'],['Artificial','Natural'],['Clásico','Romántico'],['Grueso','Delgado'],['Específico','General'],['Placentero','Agobiante'],['Activo','Pasivo'],['Masculino','Femenino'],['Tímido','Valeroso'],['Discreto','Agresivo']];
+
+// ── SLIDER STATE ──
+const vals = new Array(PAIRS.length).fill(4);
+
+function onSlider(i, v) {
+  vals[i] = parseInt(v);
+  document.getElementById('sv' + i).textContent = v;
+  const pct = ((v - 1) / 6 * 100).toFixed(1);
+  const s = document.getElementById('s' + i);
+  s.style.background = `linear-gradient(to right,var(--gold) ${pct}%,var(--gold) ${pct}%,#333 ${pct}%,#333 100%)`;
+  updateChart();
+  updateAxisSummary();
+}
+
+// init slider gradients
+window.addEventListener('DOMContentLoaded', () => {
+  for (let i = 0; i < PAIRS.length; i++) {
+    const s = document.getElementById('s' + i);
+    if (s) s.style.background = 'linear-gradient(to right,var(--gold) 50%,#333 50%)';
+  }
+  updateChart();
+  updateAxisSummary();
+  initDrag();
+});
+
+// ── LIVE CHART ──
+function updateChart() {
+  const svg = document.getElementById('liveChart');
+  const W = 360, PAD_L = 80, PAD_R = 50, TOP = 32, ROW = 28;
+  const xScale = v => PAD_L + (v - 1) / 6 * (W - PAD_L - PAD_R);
+  const H = TOP + PAIRS.length * ROW + 20;
+  svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+
+  let out = `<rect width="${W}" height="${H}" fill="#090907"/>`;
+  for (let v = 1; v <= 7; v++) {
+    const x = xScale(v);
+    const col = v === 4 ? '#2e2e1e' : '#1a1a14';
+    out += `<line x1="${x}" y1="${TOP-10}" x2="${x}" y2="${H-4}" stroke="${col}" stroke-width="${v===4?1.2:0.6}"/>`;
+    out += `<text x="${x}" y="${TOP-14}" text-anchor="middle" font-size="11" fill="${v===4?'#c9a227':'#555'}" font-family="monospace">${v}</text>`;
+  }
+  let pts = [];
+  for (let i = 0; i < PAIRS.length; i++) {
+    const y = TOP + i * ROW + ROW / 2;
+    const bg = i % 2 === 0 ? '#0f0f0a' : '#131310';
+    out += `<rect x="0" y="${TOP + i*ROW}" width="${W}" height="${ROW}" fill="${bg}"/>`;
+    const [L, R] = PAIRS[i];
+    out += `<text x="${PAD_L - 4}" y="${y + 4}" text-anchor="end" font-size="10" fill="#cdc9c0" font-family="monospace">${L}</text>`;
+    out += `<text x="${W - PAD_R + 4}" y="${y + 4}" text-anchor="start" font-size="10" fill="#cdc9c0" font-family="monospace">${R}</text>`;
+    const px = xScale(vals[i]);
+    pts.push(`${px},${y}`);
+  }
+  out += `<polyline points="${pts.join(' ')}" fill="none" stroke="#c9a227" stroke-width="2" opacity="0.9"/>`;
+  for (let i = 0; i < PAIRS.length; i++) {
+    const y = TOP + i * ROW + ROW / 2;
+    const px = xScale(vals[i]);
+    out += `<circle cx="${px}" cy="${y}" r="4.5" fill="#c9a227"/>`;
+    out += `<circle cx="${px}" cy="${y}" r="1.8" fill="white" opacity="0.7"/>`;
+  }
+  svg.innerHTML = out;
+
+  const tf = document.getElementById('tipografia')?.value?.trim();
+  document.getElementById('chartName').textContent = tf || '—';
+
+  const lefts = [], rights = [];
+  for (let i = 0; i < PAIRS.length; i++) {
+    if (vals[i] <= 2) lefts.push(PAIRS[i][0]);
+    if (vals[i] >= 6) rights.push(PAIRS[i][1]);
+  }
+  document.getElementById('left-dominant').textContent = lefts.length ? lefts.join(' · ') : '—';
+  document.getElementById('right-dominant').textContent = rights.length ? rights.join(' · ') : '—';
+}
+
+// Axis indices
+const POT_IDX = [3,8,13,16,21];
+const ACT_IDX = [6,19,5,3];
+const VAL_IDX = [0,9,10,11,7,18];
+
+function axisAvg(indices) {
+  const v = indices.map(i => vals[i]);
+  return (v.reduce((a,b)=>a+b,0)/v.length).toFixed(1);
+}
+
+function updateAxisSummary() {
+  const describeAxis = (avg) => {
+    const a = parseFloat(avg);
+    if (a <= 2) return `Polo izquierdo fuerte (≈${avg})`;
+    if (a <= 3.2) return `Tendencia izquierda (≈${avg})`;
+    if (a <= 4.8) return `Equilibrio neutro (≈${avg})`;
+    if (a <= 5.8) return `Tendencia derecha (≈${avg})`;
+    return `Polo derecho fuerte (≈${avg})`;
+  };
+  document.getElementById('ax1-val').textContent = describeAxis(axisAvg(POT_IDX));
+  document.getElementById('ax2-val').textContent = describeAxis(axisAvg(ACT_IDX));
+  document.getElementById('ax3-val').textContent = describeAxis(axisAvg(VAL_IDX));
+}
+
+// ── HOTSPOT DRAG ──
+const hsData = Array.from({length:9}, (_,i) => ({id:i,label:'',desc:'',val:4,labeled:false}));
+let activeHs = null;
+
+function initDrag() {
+  const outer = document.getElementById('stageOuter');
+  document.querySelectorAll('.hs').forEach(hs => {
+    let dragging = false, startX, startY, origLeft, origTop;
+    hs.addEventListener('mousedown', e => {
+      if (e.button !== 0) return;
+      dragging = true;
+      startX = e.clientX; startY = e.clientY;
+      origLeft = parseFloat(hs.style.left);
+      origTop = parseFloat(hs.style.top);
+      hs.style.animation = 'none';
+      e.preventDefault();
+    });
+    document.addEventListener('mousemove', e => {
+      if (!dragging) return;
+      const r = outer.getBoundingClientRect();
+      const dx = (e.clientX - startX) / r.width * 100;
+      const dy = (e.clientY - startY) / r.height * 100;
+      hs.style.left = Math.max(2, Math.min(98, origLeft + dx)) + '%';
+      hs.style.top = Math.max(2, Math.min(98, origTop + dy)) + '%';
+    });
+    document.addEventListener('mouseup', e => {
+      if (dragging) {
+        dragging = false;
+        const id = parseInt(hs.dataset.id);
+        if (!hsData[id].labeled) hs.style.animation = '';
+      }
+    });
+    hs.addEventListener('touchstart', e => {
+      const t = e.touches[0];
+      dragging = true;
+      startX = t.clientX; startY = t.clientY;
+      origLeft = parseFloat(hs.style.left);
+      origTop = parseFloat(hs.style.top);
+      hs.style.animation = 'none';
+    }, {passive:true});
+    hs.addEventListener('touchmove', e => {
+      if (!dragging) return;
+      const t = e.touches[0];
+      const r = outer.getBoundingClientRect();
+      const dx = (t.clientX - startX) / r.width * 100;
+      const dy = (t.clientY - startY) / r.height * 100;
+      hs.style.left = Math.max(2, Math.min(98, origLeft + dx)) + '%';
+      hs.style.top = Math.max(2, Math.min(98, origTop + dy)) + '%';
+      e.preventDefault();
+    }, {passive:false});
+    hs.addEventListener('touchend', () => { dragging = false; });
+  });
+}
+
+// ── MODAL ──
+function openHsModal(id) {
+  activeHs = id;
+  document.getElementById('modal-num').textContent = id + 1;
+  const d = hsData[id];
+  const sel = document.getElementById('m-attr');
+  const opts = Array.from(sel.options).map(o => o.value);
+  if (d.label && opts.includes(d.label)) {
+    sel.value = d.label;
+    document.getElementById('m-custom-wrap').style.display = 'none';
+  } else if (d.label) {
+    sel.value = 'custom';
+    document.getElementById('m-custom-wrap').style.display = 'flex';
+    document.getElementById('m-custom').value = d.label;
+  } else {
+    sel.value = '';
+    document.getElementById('m-custom-wrap').style.display = 'none';
+  }
+  document.getElementById('m-desc').value = d.desc;
+  document.getElementById('m-val').value = d.val;
+  document.getElementById('m-val-display').textContent = d.val;
+  document.getElementById('modal').classList.add('open');
+}
+
+document.getElementById('m-attr').addEventListener('change', function() {
+  document.getElementById('m-custom-wrap').style.display = this.value === 'custom' ? 'flex' : 'none';
+});
+
+function closeModal() {
+  document.getElementById('modal').classList.remove('open');
+  activeHs = null;
+}
+
+function saveHotspot() {
+  if (activeHs === null) return;
+  const sel = document.getElementById('m-attr').value;
+  const label = sel === 'custom' ? document.getElementById('m-custom').value.trim() : sel;
+  const desc = document.getElementById('m-desc').value.trim();
+  const val = parseInt(document.getElementById('m-val').value);
+  hsData[activeHs] = {id:activeHs, label, desc, val, labeled:!!label};
+  const hs = document.getElementById('hs' + activeHs);
+  const tag = hs.querySelector('.hs-tag') || (() => { const t=document.createElement('div');t.className='hs-tag';hs.appendChild(t);return t;})();
+  if (label) {
+    tag.textContent = label + ' · ' + val;
+    hs.classList.add('labeled');
+    hs.style.animation = 'none';
+    hs.style.borderColor = '#22d3ee';
+    hs.style.background = 'rgba(34,211,238,.18)';
+    hs.querySelector('.hsn').style.color = '#22d3ee';
+  }
+  closeModal();
+}
+
+function clearHotspot() {
+  if (activeHs === null) return;
+  hsData[activeHs] = {id:activeHs,label:'',desc:'',val:4,labeled:false};
+  const hs = document.getElementById('hs' + activeHs);
+  hs.classList.remove('labeled');
+  hs.style.animation = '';
+  hs.style.borderColor = 'var(--accent)';
+  hs.style.background = 'rgba(201,162,39,.15)';
+  hs.querySelector('.hsn').style.color = 'var(--accent)';
+  const tag = hs.querySelector('.hs-tag');
+  if (tag) tag.textContent = '';
+  closeModal();
+}
+
+document.getElementById('modal').addEventListener('click', e => {
+  if (e.target === document.getElementById('modal')) closeModal();
+});
+
+// ── IMAGE UPLOAD ──
+function loadImage(input) {
+  if (!input.files || !input.files[0]) return;
+  const file = input.files[0];
+  const reader = new FileReader();
+  reader.onload = e => {
+    const img = document.getElementById('stageImg');
+    const ph = document.getElementById('stagePlaceholder');
+    const outer = document.getElementById('stageOuter');
+    img.src = e.target.result;
+    img.style.display = 'block';
+    ph.style.display = 'none';
+    outer.classList.add('has-image');
+  };
+  reader.readAsDataURL(file);
+}
+
+document.getElementById('tipografia')?.addEventListener('input', updateChart);
+
+// ══════════════════════════════════════════════════════
+// PRINT / PDF — Genera resumen completo antes de imprimir
+// ══════════════════════════════════════════════════════
+function buildPrintSummary() {
+  const container = document.getElementById('printSummary');
+  const esc = s => (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+
+  const nombre = document.getElementById('nombre').value.trim() || '—';
+  const email  = document.getElementById('email').value.trim() || '—';
+  const codigo = document.getElementById('codigo').value.trim() || '—';
+  const seccion = document.getElementById('seccion').value.trim() || '—';
+  const tipografia = document.getElementById('tipografia').value.trim() || '—';
+  const now = new Date();
+  const timestamp = now.toLocaleDateString('es-PE',{year:'numeric',month:'long',day:'numeric'})
+    + ' · ' + now.toLocaleTimeString('es-PE',{hour:'2-digit',minute:'2-digit'});
+
+  let html = '';
+
+  // ── 1. DATOS DEL ESTUDIANTE ──
+  html += `
+  <div class="ps-block">
+    <div class="ps-title">✦ Datos del Estudiante</div>
+    <div class="ps-grid">
+      <div class="ps-field">
+        <span class="ps-label">Nombre completo</span>
+        <span class="ps-value">${esc(nombre)}</span>
+      </div>
+      <div class="ps-field">
+        <span class="ps-label">Correo electrónico</span>
+        <span class="ps-value ps-email">${esc(email)}</span>
+      </div>
+      <div class="ps-field">
+        <span class="ps-label">Código de estudiante</span>
+        <span class="ps-value">${esc(codigo)}</span>
+      </div>
+      <div class="ps-field">
+        <span class="ps-label">Sección / Turno</span>
+        <span class="ps-value">${esc(seccion)}</span>
+      </div>
+      <div class="ps-field" style="grid-column:1/-1">
+        <span class="ps-label">Tipografía analizada</span>
+        <span class="ps-value">${esc(tipografia)}</span>
+      </div>
+    </div>
+    <div class="ps-timestamp">Generado: ${timestamp}</div>
+  </div>`;
+
+  // ── 2. CONSTELACIÓN DE MOLES (hotspots etiquetados) ──
+  const labeled = hsData.filter(d => d.labeled);
+  html += `
+  <div class="ps-block">
+    <div class="ps-title">✦ Constelación de Moles — Hotspots Etiquetados (${labeled.length} de 9)</div>`;
+  if (labeled.length > 0) {
+    html += `
+    <table class="ps-hs-table">
+      <thead>
+        <tr><th>#</th><th>Atributo</th><th>Val.</th><th>Descripción / Connotación</th></tr>
+      </thead>
+      <tbody>`;
+    labeled.forEach(d => {
+      html += `<tr>
+        <td class="ps-hs-num">${d.id+1}</td>
+        <td>${esc(d.label)}</td>
+        <td class="ps-hs-val">${d.val}</td>
+        <td>${esc(d.desc) || '<em style="color:#aaa">Sin descripción</em>'}</td>
+      </tr>`;
+    });
+    html += `</tbody></table>`;
+  } else {
+    html += `<p style="font-size:9pt;color:#888;font-style:italic;margin-top:6px">No se etiquetaron hotspots.</p>`;
+  }
+  html += `</div>`;
+
+  // ── 3. PERFIL DE POLARIDADES — Tabla completa con barras ──
+  html += `
+  <div class="ps-block">
+    <div class="ps-title">✦ Perfil de Polaridades — Diferencial Semántico (23 pares)</div>
+    <table class="ps-pol-table">
+      <thead>
+        <tr><th>Polo izq.</th><th>Posición</th><th>Val.</th><th>Polo der.</th></tr>
+      </thead>
+      <tbody>`;
+  PAIRS.forEach(([L,R], i) => {
+    const pct = ((vals[i]-1)/6*100).toFixed(0);
+    html += `<tr>
+      <td class="ps-pol-l">${esc(L)}</td>
+      <td class="ps-pol-bar">
+        <div class="ps-bar-track"><div class="ps-bar-dot" style="left:${pct}%"></div></div>
+      </td>
+      <td class="ps-pol-v">${vals[i]}</td>
+      <td class="ps-pol-r">${esc(R)}</td>
+    </tr>`;
+  });
+  html += `</tbody></table>`;
+
+  // Axis summary
+  const descAxis = (avg) => {
+    const a = parseFloat(avg);
+    if (a <= 2) return `Polo izq. fuerte (${avg})`;
+    if (a <= 3.2) return `Tendencia izq. (${avg})`;
+    if (a <= 4.8) return `Equilibrio neutro (${avg})`;
+    if (a <= 5.8) return `Tendencia der. (${avg})`;
+    return `Polo der. fuerte (${avg})`;
+  };
+  html += `
+    <div style="margin-top:10px">
+      <div class="ps-axis-row">
+        <div class="ps-axis-dot" style="background:#ef4444!important"></div>
+        <span class="ps-axis-label">Potencia</span>
+        <span class="ps-axis-val">${descAxis(axisAvg(POT_IDX))}</span>
+      </div>
+      <div class="ps-axis-row">
+        <div class="ps-axis-dot" style="background:#c9a227!important"></div>
+        <span class="ps-axis-label">Actividad</span>
+        <span class="ps-axis-val">${descAxis(axisAvg(ACT_IDX))}</span>
+      </div>
+      <div class="ps-axis-row">
+        <div class="ps-axis-dot" style="background:#22d3ee!important"></div>
+        <span class="ps-axis-label">Valoración</span>
+        <span class="ps-axis-val">${descAxis(axisAvg(VAL_IDX))}</span>
+      </div>
+    </div>`;
+
+  // Dominant poles
+  const lefts = [], rights = [];
+  PAIRS.forEach(([L,R],i) => { if(vals[i]<=2) lefts.push(L); if(vals[i]>=6) rights.push(R); });
+  if (lefts.length || rights.length) {
+    html += `<div style="margin-top:8px;font-size:8.5pt;color:#555">`;
+    if (lefts.length) html += `<strong style="color:#b8860b">Polo izq. dominante:</strong> ${esc(lefts.join(' · '))}<br>`;
+    if (rights.length) html += `<strong style="color:#0077aa">Polo der. dominante:</strong> ${esc(rights.join(' · '))}`;
+    html += `</div>`;
+  }
+  html += `</div>`;
+
+  // ── 4. RESPUESTAS AL CUESTIONARIO ──
+  const questions = [
+    {id:'qa1', num:'P01', title:'Análisis formal + connotación'},
+    {id:'qa2', num:'P02', title:'Retícula y tono de voz'},
+    {id:'qa3', num:'P03', title:'Propuesta creativa'}
+  ];
+  html += `<div class="ps-block">
+    <div class="ps-title">✦ Cuestionario — Respuestas del Estudiante</div>`;
+  questions.forEach(q => {
+    const answer = document.getElementById(q.id).value.trim();
+    html += `
+    <div style="margin-bottom:14px">
+      <div style="font-family:'DM Mono',monospace;font-size:7.5pt;letter-spacing:.1em;text-transform:uppercase;color:#b8860b;margin-bottom:4px">${q.num} · ${esc(q.title)}</div>
+      <div class="ps-answer">${answer ? esc(answer) : '<em style="color:#aaa">Sin respuesta</em>'}</div>
+    </div>`;
+  });
+  html += `</div>`;
+
+  container.innerHTML = html;
+}
+
+function printPDF(){
+  buildPrintSummary();
+  // Small delay to let DOM render the summary
+  requestAnimationFrame(() => {
+    requestAnimationFrame(() => {
+      window.print();
+    });
+  });
+}
+
+// ── FORM SUBMIT ──
+function submitForm(e) {
+  e.preventDefault();
+  let valid = true;
+
+  const ni = document.getElementById('nombre');
+  const nw = document.getElementById('fw-nombre');
+  if (!ni.value.trim()) { nw.classList.add('show-err'); ni.classList.add('err'); valid=false; }
+  else { nw.classList.remove('show-err'); ni.classList.remove('err'); }
+
+  const ei = document.getElementById('email');
+  const ew = document.getElementById('fw-email');
+  const rx = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  if (!rx.test(ei.value.trim())) { ew.classList.add('show-err'); ei.classList.add('err'); valid=false; }
+  else { ew.classList.remove('show-err'); ei.classList.remove('err'); }
+
+  const ti = document.getElementById('tipografia');
+  if (!ti.value.trim()) { ti.classList.add('err'); valid=false; }
+  else ti.classList.remove('err');
+
+  ['qa1','qa2','qa3'].forEach((id,i) => {
+    const ta = document.getElementById(id);
+    const blk = document.getElementById('qb'+(i+1));
+    if (!ta.value.trim() || ta.value.trim().length < 30) { blk.classList.add('err'); valid=false; }
+    else blk.classList.remove('err');
+  });
+
+  if (!valid) { document.querySelector('.err')?.scrollIntoView({behavior:'smooth',block:'center'}); return; }
+
+  const hsLines = hsData.filter(d=>d.labeled).map(d=>`  Hotspot ${d.id+1} · ${d.label} · val.${d.val}\n    ${d.desc}`).join('\n');
+  const polLines = PAIRS.map((p,i)=>`  ${p[0]} / ${p[1]}: ${vals[i]}`).join('\n');
+
+  const body = [
+    `=== ACTIVIDAD S3 · CONSTELACIÓN DE MOLES · PERFIL DE POLARIDADES ===`,
+    `Tipografía analizada: ${ti.value}`,
+    `Nombre: ${ni.value}`,
+    `Email: ${ei.value}`,
+    `Código: ${document.getElementById('codigo').value||'—'}`,
+    `Sección: ${document.getElementById('seccion').value||'—'}`, '',
+    '--- CONSTELACIÓN DE MOLES (hotspots etiquetados) ---', '',
+    hsLines || '(sin hotspots etiquetados)', '',
+    '--- PERFIL DE POLARIDADES (valores 1-7) ---', '',
+    polLines, '',
+    '--- P01 · ANÁLISIS FORMAL + CONNOTACIÓN ---', '',
+    document.getElementById('qa1').value, '',
+    '--- P02 · RETÍCULA Y TONO DE VOZ ---', '',
+    document.getElementById('qa2').value, '',
+    '--- P03 · PROPUESTA CREATIVA ---', '',
+    document.getElementById('qa3').value, '',
+    'Curso: Tipografía · UTP · Semana 3 · 2026',
+    'Docente: Mg Mario Quiroz',
+  ].join('\n');
+
+  const subj = encodeURIComponent(`[Tipografía UTP S3] ${ti.value} — ${ni.value}`);
+  const to = `c12139@utp.edu.pe,${encodeURIComponent(ei.value)}`;
+  window.location.href = `mailto:${to}?subject=${subj}&body=${encodeURIComponent(body)}`;
+  document.getElementById('ok-msg').style.display = 'block';
+}
+
+// ── PWA · SERVICE WORKER (HTTPS o localhost) ──
+(function(){
+  if(!('serviceWorker' in navigator)) return;
+  // Permitir SW en https: y localhost (para pruebas)
+  const proto = location.protocol;
+  const host = location.hostname;
+  if(proto !== 'https:' && host !== 'localhost' && host !== '127.0.0.1') return;
+
+  try{
+    const CACHE_NAME = 'moles-utp-s3-v3';
+    const swCode = `
+      const CACHE = '${CACHE_NAME}';
+      const PRECACHE = [self.registration.scope];
+
+      self.addEventListener('install', e => {
+        e.waitUntil(
+          caches.open(CACHE)
+            .then(c => c.addAll(PRECACHE))
+            .then(() => self.skipWaiting())
+        );
+      });
+
+      self.addEventListener('activate', e => {
+        e.waitUntil(
+          caches.keys().then(keys =>
+            Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k)))
+          ).then(() => self.clients.claim())
+        );
+      });
+
+      self.addEventListener('fetch', e => {
+        // Solo cachear GET
+        if (e.request.method !== 'GET') return;
+        // No cachear extensiones de Chrome ni data: URIs
+        if (e.request.url.startsWith('chrome-extension://')) return;
+        if (e.request.url.startsWith('data:')) return;
+
+        e.respondWith(
+          fetch(e.request)
+            .then(response => {
+              if (response.ok) {
+                const clone = response.clone();
+                caches.open(CACHE).then(c => c.put(e.request, clone));
+              }
+              return response;
+            })
+            .catch(() =>
+              caches.match(e.request).then(cached =>
+                cached || new Response(
+                  '<html><body style="font-family:sans-serif;text-align:center;padding:40px"><h2>Sin conexión</h2><p>Recarga cuando tengas internet.</p></body></html>',
+                  { status:503, headers:{'Content-Type':'text/html;charset=utf-8'} }
+                )
+              )
+            )
+        );
+      });
+    `;
+    const blob = new Blob([swCode], {type:'application/javascript'});
+    const url = URL.createObjectURL(blob);
+    navigator.serviceWorker.register(url, {scope:'.'})
+      .then(r => {
+        console.log('✓ SW registrado:', r.scope);
+        // Verificar actualizaciones cada 30 min
+        setInterval(() => r.update(), 30 * 60 * 1000);
+      })
+      .catch(err => console.warn('SW registro falló:', err));
+  } catch(e) { /* silencio */ }
+})();
+
+// ── PWA · INSTALL PROMPT ──
+let deferredPrompt = null;
+window.addEventListener('beforeinstallprompt', e => {
+  e.preventDefault();
+  deferredPrompt = e;
+  const btn = document.getElementById('btnInstall');
+  if(btn) btn.style.display = 'inline-flex';
+});
+
+function installPWA(){
+  if(!deferredPrompt) return;
+  deferredPrompt.prompt();
+  deferredPrompt.userChoice.then(r => {
+    if(r.outcome === 'accepted') {
+      document.getElementById('btnInstall').style.display = 'none';
+    }
+    deferredPrompt = null;
+  });
+}
+
+window.addEventListener('appinstalled', () => {
+  document.getElementById('btnInstall').style.display = 'none';
+  deferredPrompt = null;
+});
+
+// ── OFFLINE DETECTION ──
+function checkOnline(){
+  const bar = document.getElementById('offlineBar');
+  if(bar) bar.classList.toggle('show', !navigator.onLine);
+}
+window.addEventListener('online', checkOnline);
+window.addEventListener('offline', checkOnline);
+checkOnline();
+</script>
+</body>
+</html>
